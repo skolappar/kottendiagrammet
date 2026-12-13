@@ -63,7 +63,7 @@
       return {
         niva: 1, typ: "rakna", rader: rader, fraga: fraga,
         fragaText: "Hur många " + SLAG[fraga.slag].plural + " har Kotten?",
-        text: ratt1 + " " + SLAG[fraga.slag].plural + ". Bra räknat!",
+        text: ratt1 + " " + (ratt1 === 1 ? SLAG[fraga.slag].namn : SLAG[fraga.slag].plural) + ". Bra räknat!",
         ratt: ratt1, alternativ: alt1, svar: alt1.indexOf(ratt1)
       };
     }

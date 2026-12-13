@@ -62,5 +62,7 @@ window.__ROST = {
  "Fyra": "ce2c605305",
  "Fem": "f4ce065b1d",
  "Sex": "68bb04bd54",
- "Sju": "3dc5da56d5"
+ "Sju": "3dc5da56d5",
+ "kotte": "kd-kotte",
+ "svamp": "kd-svamp"
 };
